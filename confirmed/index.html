@@ -10,12 +10,12 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 :root{
-  --bg:#000000;
-  --accent:#00FFFF;
+  --bg:#070B1F;
+  --accent:#FF9A3C;
   --text:#FFFFFF;
   --text-dim:rgba(255,255,255,.62);
-  --text-faint:rgba(255,255,255,.38);
-  --glass:rgba(255,255,255,.06);
+  --text-faint:rgba(255,255,255,.55);
+  --glass:rgba(24,30,66,.72);
   --glass-border:rgba(255,255,255,.12);
 }
 *{box-sizing:border-box}
@@ -26,7 +26,7 @@ body{
   align-items:center;
   justify-content:center;
   padding:32px 24px;
-  background:var(--bg);
+  background:linear-gradient(180deg,#070B1F 0%,#0D1636 60%,#1D2C5C 100%) fixed var(--bg);
   color:var(--text);
   font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP","Yu Gothic",sans-serif;
   line-height:1.85;
@@ -39,7 +39,7 @@ body::before{
   top:-30vh;left:50%;
   width:120vw;height:80vh;
   transform:translateX(-50%);
-  background:radial-gradient(ellipse at center, rgba(0,255,255,.13), transparent 62%);
+  background:radial-gradient(ellipse at center, rgba(255,154,60,.13), transparent 62%);
   pointer-events:none;
 }
 .box{position:relative;width:100%;max-width:460px;text-align:center}
@@ -63,7 +63,7 @@ strong{color:var(--text);font-weight:600}
   margin-top:28px;
   border-radius:16px;
   background:var(--accent);
-  color:#000;
+  color:#14102A;
   text-decoration:none;
   font-weight:700;
   font-size:17px;
