@@ -31,7 +31,7 @@ LP・プライバシーポリシー・PCでメールを開かれた時の受け�
 | --- | --- |
 | `index.html` テスト参加ボタン | [テスター参加のアンケート](https://docs.google.com/forms/d/e/1FAIpQLSctUfe6soJy6VYiFwO-6R34TzIcpuHMN7pLC-8OYsaSNLHOUg/viewform) |
 | `index.html` 有料版ボタン | [有料機能実装へのアンケート](https://docs.google.com/forms/d/e/1FAIpQLSeQR8kTQ1gI83jnXGpF7_khRro9N38dkZQCOT_aqUN8QO_jBA/viewform) |
-| `privacy/index.html` 制定日・改定日 | 制定 2026年9月12日・改定 2026年10月7日（9章：アカウントの削除はアプリから） |
+| `privacy/index.html` 制定日・改定日 | 制定 2026年9月12日・改定 2026年12月28日（呼び名を新しいアプリに・取得する情報と見える情報の書き漏れ・将来の AI） |
 | `ga.js` 測定 ID | `G-4BQ9GW8NZM`（GA4 プロパティ `asazora.com` のウェブストリーム。2026-09-15） |
 
 未入力のプレースホルダが残っていないかの確認:
